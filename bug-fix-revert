@@ -1,0 +1,5 @@
+$ curl -s https://api.github.com/repos/tilakgowda1615/mcino-Introduction-to-Git-and-GitHub/pulls/1 | grep -E '"state"|"title"|"full_name"'
+  "state": "closed",
+  "title": "Update README.md",
+      "full_name": "tilakgowda1615/mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "tilakgowda1615/mcino-Introduction-to-Git-and-GitHub",
