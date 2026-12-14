@@ -1,0 +1,1 @@
+(curl.exe -s https://api.github.com/repos/tilakgowda1615/mcino-Introduction-to-Git-and-GitHub | Select-String '"fork":|"full_name":' | Select-Object -First 3) | Out-File -Encoding utf8 forked-repo; Get-Content forked-repo
