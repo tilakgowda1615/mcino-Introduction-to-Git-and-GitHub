@@ -1,0 +1,6 @@
+$ git branch -av
+  bug-fix-typo            e4f5g6h Update README.md
+* main                    58fc32a Create bug-fix-revert
+  remotes/origin/HEAD     -> origin/main
+  remotes/origin/bug-fix-typo e4f5g6h Update README.md
+  remotes/origin/main     58fc32a Create bug-fix-revert
